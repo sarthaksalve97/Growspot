@@ -1,54 +1,117 @@
+
+
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="Discover creators, businesses, websites, AI tools and services on GrowSpot.">
-  <title>GrowSpot — Get discovered. Grow faster.</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Discover creators, businesses, websites, AI tools and services on GrowSpot.">
+<title>GrowSpot — Get discovered. Grow faster.</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.listing-form{display:grid;gap:14px;max-width:520px;width:100%;margin-top:20px}
+.listing-form input,.listing-form select,.listing-form textarea{width:100%;padding:14px;border:1px solid #d9deea;border-radius:10px;font:inherit;background:white;color:#101827}
+.listing-form textarea{min-height:100px;resize:vertical}
+.listing-form button{border:0;cursor:pointer;font:inherit}
+.form-note{font-size:13px;color:#667085}
+</style>
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="#"><span class="brand-mark">G</span><span>Grow<span class="brand-accent">Spot</span></span></a>
-  <nav class="desktop-nav"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#list">List yourself</a></nav>
-  <a class="header-cta" href="#list">Get listed ↗</a>
+<a class="brand" href="#"><span class="brand-mark">G</span><span>Grow<span class="brand-accent">Spot</span></span></a>
+<nav class="desktop-nav"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#list">List yourself</a></nav>
+<a class="header-cta" href="#list">Get listed ↗</a>
 </header>
 <main>
 <section class="hero">
-  <div class="hero-content">
-    <div class="eyebrow"><span class="live-dot"></span> DISCOVER WHAT'S NEXT</div>
-    <h1>Good things deserve<br><span>to be discovered.</span></h1>
-    <p class="hero-copy">Find creators, local businesses, websites, AI tools and services — all in one growing place.</p>
-    <form class="search-box" id="searchForm"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search creators, services, tools..." aria-label="Search GrowSpot"><button type="submit">Search →</button></form>
-    <div class="hero-note">✦ Starting in Nashik. Growing across India.</div>
-  </div>
-  <div class="hero-glow"></div>
-  <div class="floating-card float-a"><span class="float-icon purple">▶</span><span><b>Creators</b><small>Make your work visible</small></span></div>
-  <div class="floating-card float-b"><span class="float-icon green">⌂</span><span><b>Local businesses</b><small>Reach more people</small></span></div>
+<div class="hero-content">
+<div class="eyebrow"><span class="live-dot"></span> DISCOVER WHAT'S NEXT</div>
+<h1>Good things deserve<br><span>to be discovered.</span></h1>
+<p class="hero-copy">Find creators, local businesses, websites, AI tools and services — all in one growing place.</p>
+<form class="search-box" id="searchForm"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search creators, services, tools..." aria-label="Search GrowSpot"><button type="submit">Search →</button></form>
+<div class="hero-note">✦ Starting in Nashik. Growing across India.</div>
+</div>
+<div class="hero-glow"></div>
+<div class="floating-card float-a"><span class="float-icon purple">▶</span><span><b>Creators</b><small>Make your work visible</small></span></div>
+<div class="floating-card float-b"><span class="float-icon green">⌂</span><span><b>Local businesses</b><small>Reach more people</small></span></div>
 </section>
 <section class="section" id="explore">
-  <div class="section-heading"><div><div class="eyebrow dark-eyebrow">EXPLORE GROWSPOT</div><h2>Find your next favourite.</h2></div><p>One platform. Many possibilities.</p></div>
-  <div class="category-row" id="categoryFilters">
-    <button class="filter-chip active" data-category="All">✦ All</button><button class="filter-chip" data-category="Creators">▶ Creators</button><button class="filter-chip" data-category="Businesses">⌂ Businesses</button><button class="filter-chip" data-category="Websites">↗ Websites</button><button class="filter-chip" data-category="AI Tools">✧ AI tools</button><button class="filter-chip" data-category="Services">◇ Services</button><button class="filter-chip" data-category="Education">▤ Education</button>
-  </div>
-  <div class="listing-grid" id="listingGrid">
-    <article class="listing-card" data-category="Creators" data-search="creators youtube instagram content"><div class="listing-top"><span class="listing-symbol lavender">▶</span><span class="tag">CREATORS</span></div><h3>Creators & channels</h3><p>Discover people making content worth following.</p><span class="card-link">Explore creators ↗</span></article>
-    <article class="listing-card" data-category="Businesses" data-search="local business shop nashik"><div class="listing-top"><span class="listing-symbol mint">⌂</span><span class="tag">LOCAL</span></div><h3>Local businesses</h3><p>Find shops and businesses around your city.</p><span class="card-link">Explore businesses ↗</span></article>
-    <article class="listing-card" data-category="Websites" data-search="websites online platforms"><div class="listing-top"><span class="listing-symbol peach">↗</span><span class="tag">WEB</span></div><h3>Useful websites</h3><p>Explore helpful websites and online platforms.</p><span class="card-link">Explore websites ↗</span></article>
-    <article class="listing-card" data-category="AI Tools" data-search="ai tools productivity artificial intelligence"><div class="listing-top"><span class="listing-symbol blue">✧</span><span class="tag">AI & TECH</span></div><h3>AI tools</h3><p>Discover tools that help you work smarter.</p><span class="card-link">Explore AI tools ↗</span></article>
-    <article class="listing-card" data-category="Services" data-search="services freelancers professionals"><div class="listing-top"><span class="listing-symbol yellow">◇</span><span class="tag">SERVICES</span></div><h3>Services & professionals</h3><p>Connect with people offering useful services.</p><span class="card-link">Explore services ↗</span></article>
-    <article class="listing-card" data-category="Education" data-search="education courses learning skills"><div class="listing-top"><span class="listing-symbol rose">▤</span><span class="tag">LEARNING</span></div><h3>Education & learning</h3><p>Find learning resources, courses and skills.</p><span class="card-link">Explore learning ↗</span></article>
-  </div>
-  <p class="empty-state" id="emptyState" hidden>No matches found. Try another search or category.</p>
+<div class="section-heading"><div><div class="eyebrow dark-eyebrow">EXPLORE GROWSPOT</div><h2>Find your next favourite.</h2></div><p>One platform. Many possibilities.</p></div>
+<div class="category-row" id="categoryFilters">
+<button class="filter-chip active" data-category="All">✦ All</button>
+<button class="filter-chip" data-category="Creators">▶ Creators</button>
+<button class="filter-chip" data-category="Businesses">⌂ Businesses</button>
+<button class="filter-chip" data-category="Websites">↗ Websites</button>
+<button class="filter-chip" data-category="AI Tools">✧ AI tools</button>
+<button class="filter-chip" data-category="Services">◇ Services</button>
+<button class="filter-chip" data-category="Education">▤ Education</button>
+</div>
+<div class="listing-grid" id="listingGrid">
+<article class="listing-card" data-category="Creators" data-search="creators youtube instagram content"><div class="listing-top"><span class="listing-symbol lavender">▶</span><span class="tag">CREATORS</span></div><h3>Creators & channels</h3><p>Discover people making content worth following.</p><span class="card-link">Explore creators ↗</span></article>
+<article class="listing-card" data-category="Businesses" data-search="local business shop nashik"><div class="listing-top"><span class="listing-symbol mint">⌂</span><span class="tag">LOCAL</span></div><h3>Local businesses</h3><p>Find shops and businesses around your city.</p><span class="card-link">Explore businesses ↗</span></article>
+<article class="listing-card" data-category="Websites" data-search="websites online platforms"><div class="listing-top"><span class="listing-symbol peach">↗</span><span class="tag">WEB</span></div><h3>Useful websites</h3><p>Explore helpful websites and online platforms.</p><span class="card-link">Explore websites ↗</span></article>
+<article class="listing-card" data-category="AI Tools" data-search="ai tools productivity artificial intelligence"><div class="listing-top"><span class="listing-symbol blue">✧</span><span class="tag">AI & TECH</span></div><h3>AI tools</h3><p>Discover tools that help you work smarter.</p><span class="card-link">Explore AI tools ↗</span></article>
+<article class="listing-card" data-category="Services" data-search="services freelancers professionals"><div class="listing-top"><span class="listing-symbol yellow">◇</span><span class="tag">SERVICES</span></div><h3>Services & professionals</h3><p>Connect with people offering useful services.</p><span class="card-link">Explore services ↗</span></article>
+<article class="listing-card" data-category="Education" data-search="education courses learning skills"><div class="listing-top"><span class="listing-symbol rose">▤</span><span class="tag">LEARNING</span></div><h3>Education & learning</h3><p>Find learning resources, courses and skills.</p><span class="card-link">Explore learning ↗</span></article>
+</div>
+<p class="empty-state" id="emptyState" hidden>No matches found. Try another search or category.</p>
 </section>
-<section class="how-section" id="how"><div class="narrow"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Visibility should be<br><span>within everyone's reach.</span></h2><div class="steps">
-  <div class="step"><span>01</span><h3>Create your listing</h3><p>Share what you do and add the details people need.</p></div>
-  <div class="step"><span>02</span><h3>Get discovered</h3><p>Help interested people find your profile on GrowSpot.</p></div>
-  <div class="step"><span>03</span><h3>Grow your reach</h3><p>Choose optional promotion when you're ready to grow further.</p></div>
-</div></div></section>
-<section class="list-cta section" id="list"><div><div class="eyebrow dark-eyebrow">YOUR NEXT STEP</div><h2>Ready to get discovered?</h2><p>GrowSpot is getting ready for its first listings in Nashik.</p></div><a class="primary-button" href="mailto:hello@growspot.in?subject=GrowSpot%20listing%20interest">I'm interested ↗</a></section>
+<section class="how-section" id="how">
+<div class="narrow">
+<div class="eyebrow">SIMPLE BY DESIGN</div>
+<h2>Visibility should be<br><span>within everyone's reach.</span></h2>
+<div class="steps">
+<div class="step"><span>01</span><h3>Create your listing</h3><p>Share what you do and add the details people need.</p></div>
+<div class="step"><span>02</span><h3>Get discovered</h3><p>Help interested people find your profile on GrowSpot.</p></div>
+<div class="step"><span>03</span><h3>Grow your reach</h3><p>Choose optional promotion when you're ready to grow further.</p></div>
+</div>
+</div>
+</section>
+<section class="list-cta section" id="list">
+<div>
+<div class="eyebrow dark-eyebrow">JOIN GROWSPOT</div>
+<h2>Get your business discovered.</h2>
+<p>Fill in your details and send your listing request directly to our team.</p>
+<form class="listing-form" id="listingForm">
+<input id="listingName" placeholder="Your name / Business name" required>
+<select id="listingCategory" required>
+<option value="">Choose category</option>
+<option>Creator</option>
+<option>Local Business</option>
+<option>Website</option>
+<option>AI Tool</option>
+<option>Service</option>
+<option>Education</option>
+</select>
+<input id="listingCity" placeholder="Your city" required>
+<input id="listingPhone" type="tel" placeholder="Your phone / WhatsApp number" required>
+<textarea id="listingDescription" placeholder="Tell us briefly about your work or business" required></textarea>
+<input id="listingLink" type="url" placeholder="Website / Instagram link (optional)">
+<button class="primary-button" type="submit">Send listing request on WhatsApp ↗</button>
+<p class="form-note">WhatsApp will open with your details. Press Send there to submit your request.</p>
+</form>
+</div>
+</section>
 </main>
-<footer><a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>Grow<span class="brand-accent">Spot</span></span></a><span>Discover. Connect. Grow.</span><span>© <span id="year"></span> GrowSpot</span></footer>
+<footer>
+<a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>Grow<span class="brand-accent">Spot</span></span></a>
+<span>Discover. Connect. Grow.</span>
+<span>© <span id="year"></span> GrowSpot</span>
+</footer>
 <script src="script.js"></script>
-</body></html>
+<script>
+document.getElementById('listingForm').addEventListener('submit',function(event){
+event.preventDefault();
+const name=document.getElementById('listingName').value.trim();
+const category=document.getElementById('listingCategory').value;
+const city=document.getElementById('listingCity').value.trim();
+const phone=document.getElementById('listingPhone').value.trim();
+const description=document.getElementById('listingDescription').value.trim();
+const link=document.getElementById('listingLink').value.trim() || 'Not provided';
+const message=`Hello GrowSpot! I want to submit a listing.\n\nName: ${name}\nCategory: ${category}\nCity: ${city}\nPhone: ${phone}\nDescription: ${description}\nLink: ${link}`;
+window.location.href='https://wa.me/917719989796?text='+encodeURIComponent(message);
+});
+</script>
+</body>
+</html>
