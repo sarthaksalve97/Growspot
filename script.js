@@ -17,14 +17,4 @@ function applyFilters() {
   emptyState.hidden = visible !== 0;
 }
 filters.forEach(button => button.addEventListener('click', () => {
-  activeCategory = button.dataset.category;
-  filters.forEach(item => item.classList.toggle('active', item === button));
-  applyFilters();
-}));
-document.getElementById('searchForm').addEventListener('submit', event => {
-  event.preventDefault();
-  applyFilters();
-  document.getElementById('explore').scrollIntoView({ behavior: 'smooth' });
-});
-searchInput.addEventListener('input', applyFilters);
-document.getElementById('year').textContent = new Date().getFullYear();
+  activeCategory =
