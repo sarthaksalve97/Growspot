@@ -119,7 +119,10 @@ if (listingForm) {
         SUPABASE_URL + '/rest/v1/listing_contacts',
         {
           method: 'POST',
-          headers,
+          headers: {
+  ...headers,
+  'Prefer': 'return=minimal'
+},
           body: JSON.stringify({
             listing_id: listing.id,
             phone: phone
